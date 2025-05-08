@@ -5,4 +5,4 @@ Location :- Digital Kings Head Office:- 1st Floor Office No. 4 Nahlian, near Pun
 
 [Contact No:- +919878111518, +918219286826]
 
-(mailto:officialdigitalkings@gmail.com)
+More Information :- [Digital Kings](https://digitalkings.in/)
